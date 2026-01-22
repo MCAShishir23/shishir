@@ -1,0 +1,37 @@
+.hedaer_main {
+  table {
+    all: revert;
+    width: 100%;
+  }
+  .profile_img {
+    width: 100%;
+  }
+  .FontTextWhite {
+    color: #fff;
+    border: none;
+    font-family: Verdana, Geneva, sans-serif;
+    font-size: 13px;
+    text-align: center;
+    h1,
+    .profile_coin {
+      margin: 0;
+      font-size: 13px;
+      font-weight: 700;
+      p {
+        margin: 0;
+      }
+    }
+  }
+  a{
+    text-decoration: unset;
+  }
+  .logout_btn{
+    font-size: 13px;
+    font-weight: 700;
+    margin-top: 2px;
+  }
+}
+
+.main-header {
+  background: linear-gradient(90.01deg, #000428 .01%, #004e92 99.99%) !important;
+}
